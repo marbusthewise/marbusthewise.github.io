@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on Install Opsec Blog</title>
+    <link>https://installopsec.com/posts/</link>
+    <description>Recent content in Posts on Install Opsec Blog</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 14 Dec 2026 23:24:20 -0500</lastBuildDate><atom:link href="https://installopsec.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Welcome to my blog.</title>
+      <link>https://installopsec.com/posts/welcome/</link>
+      <pubDate>Mon, 14 Dec 2026 23:24:20 -0500</pubDate>
+      
+      <guid>https://installopsec.com/posts/welcome/</guid>
+      
+      <description>&lt;p&gt;Hello, I am Marbus.&lt;/p&gt;
+&lt;p&gt;I am a freelance threat intelligence researcher. In other words, I read blogs, bumble around in forums, look at VT like a daumbass and try to make sense of all of it. I plan to post one sided interviews with threat actors, and some of my fun research. Oh and how can I forget, I will post cat pictures and memes because its funny.&lt;/p&gt;
+&lt;p&gt;Hopefully you like what you see.&lt;/p&gt;</description>
+      
+    </item>
+    
+  </channel>
+</rss>
