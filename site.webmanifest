@@ -1,7 +1,7 @@
 {
     "name": "Install Opsec Blog",
     "short_name": "Install Opsec Blog",
-    "start_url": "https://installopsec.com/",
+    "start_url": "http://localhost:1313/",
     "theme_color": "#434648",
     "background_color": "#ffffff",
     "display": "standalone",

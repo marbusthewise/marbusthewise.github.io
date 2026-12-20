@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Posts on Install Opsec Blog</title>
-    <link>https://installopsec.com/posts/</link>
+    <link>http://localhost:1313/posts/</link>
     <description>Recent content in Posts on Install Opsec Blog</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:50:28 -0500</lastBuildDate><atom:link href="https://installopsec.com/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 19 Dec 2026 19:50:28 -0500</lastBuildDate><atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Interview With A Threat Actor: WhiteArmor</title>
-      <link>https://installopsec.com/posts/interview-with-the-threat-actor-whitearmor/</link>
+      <link>http://localhost:1313/posts/interview-with-the-threat-actor-whitearmor/</link>
       <pubDate>Sat, 19 Dec 2026 19:50:28 -0500</pubDate>
       
-      <guid>https://installopsec.com/posts/interview-with-the-threat-actor-whitearmor/</guid>
+      <guid>http://localhost:1313/posts/interview-with-the-threat-actor-whitearmor/</guid>
       
       <description>&lt;p&gt;Hey Everyone!!&lt;/p&gt;
 &lt;p&gt;Welcome to the first official post for the blog.&lt;/p&gt;
@@ -25,10 +25,10 @@ threat actors.&lt;/p&gt;
     
     <item>
       <title>Welcome to my blog.</title>
-      <link>https://installopsec.com/posts/welcome/</link>
+      <link>http://localhost:1313/posts/welcome/</link>
       <pubDate>Mon, 14 Dec 2026 23:24:20 -0500</pubDate>
       
-      <guid>https://installopsec.com/posts/welcome/</guid>
+      <guid>http://localhost:1313/posts/welcome/</guid>
       
       <description>&lt;p&gt;Hello, I am Marbus.&lt;/p&gt;
 &lt;p&gt;I am a freelance threat intelligence researcher. In other words, I read blogs, bumble around in forums, look at VT like a daumbass and try to make sense of all of it. I plan to post one sided interviews with threat actors, and some of my fun research. Oh and how can I forget, I will post cat pictures and memes because its funny.&lt;/p&gt;
